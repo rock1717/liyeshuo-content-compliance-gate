@@ -25,7 +25,7 @@
 将仓库克隆到 Codex 技能目录：
 
 ```bash
-git clone https://github.com/<owner>/liyeshuo-content-compliance-gate.git \
+git clone https://github.com/rock1717/liyeshuo-content-compliance-gate.git \
   ~/.codex/skills/liyeshuo-content-compliance-gate
 ```
 
@@ -33,7 +33,7 @@ Windows PowerShell：
 
 ```powershell
 git clone `
-  https://github.com/<owner>/liyeshuo-content-compliance-gate.git `
+  https://github.com/rock1717/liyeshuo-content-compliance-gate.git `
   "$env:USERPROFILE\.codex\skills\liyeshuo-content-compliance-gate"
 ```
 
